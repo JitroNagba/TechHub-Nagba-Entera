@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TechHub</string>
+    <string name="computer_store_login">TechHub Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="new_user_sign_up_here">New user? Sign up here</string>
+    <string name="password_min_6_characters">Password (min 6 characters)</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="create_new_computer_store_account">Create New TechHub Account</string>
+    <string name="Email">Email</string>
+    <string name="product_catalog">Product Catalog</string>
+    <string name="add_product">Add Product</string>
+    <string name="logout">Logout</string>
+</resources>

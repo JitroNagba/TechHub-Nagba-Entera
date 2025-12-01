@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "424497696877",
+    "project_id": "techhub-40a05",
+    "storage_bucket": "techhub-40a05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424497696877:android:e51ba12cc0897532b46f64",
+        "android_client_info": {
+          "package_name": "com.Nagba.techhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsJsUFYKmqhCRpbPu12SiPrQ4cI3ErmZw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
